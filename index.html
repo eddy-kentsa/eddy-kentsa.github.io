@@ -1,118 +1,149 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Eddy KENTSA — Développeur en formation">
-  <meta property="og:title" content="Eddy KENTSA — Portfolio">
-  <meta property="og:description" content="Portfolio de Eddy KENTSA — Développeur en formation">
+  <meta name="description" content="I help complex organizations adopt new technology, and I build AI products to understand what I deploy.">
+  <meta property="og:title" content="Eddy Kentsa — AI Product Builder">
+  <meta property="og:description" content="I help complex organizations adopt new technology, and I build AI products to understand what I deploy.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/og-image.png">
-  <title>Eddy KENTSA — Portfolio</title>
+  <title data-i18n-title="meta.title">Eddy Kentsa — AI Product Builder</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>:root{--color-bg:#0a0a0a;--color-text:#e0e0e0;--color-navbar-bg:rgba(10,10,10,0.8);--color-border:#2a2a2a;--color-accent:#64ffda}:root[data-theme="light"]{--color-bg:#fff;--color-text:#1a1a1a;--color-navbar-bg:rgba(255,255,255,0.8);--color-border:#e0e0e0;--color-accent:#0d9373}body{margin:0;font-family:'Inter',sans-serif;color:var(--color-text);background-color:var(--color-bg)}.navbar{position:fixed;top:0;left:0;width:100%;z-index:100;background-color:var(--color-navbar-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--color-border)}</style>
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
   <script>
-    (function(){var t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme:light)').matches?'light':'dark');if(t==='light')document.documentElement.setAttribute('data-theme','light');})();
+    (function () {
+      var theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      if (theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+      var lang = localStorage.getItem('lang') || ((navigator.language || '').toLowerCase().indexOf('fr') === 0 ? 'fr' : 'en');
+      document.documentElement.lang = lang;
+    })();
   </script>
 </head>
-<body>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
 
-  <a href="#main-content" class="skip-link">Aller au contenu</a>
-
-  <nav class="navbar" id="navbar" aria-label="Navigation principale">
-    <div class="container navbar__inner">
-      <a href="#hero" class="navbar__logo">Eddy KENTSA</a>
-      <ul class="navbar__menu" id="navbar-menu">
-        <li><a href="#about" class="navbar__link">À propos</a></li>
-        <li><a href="#projects" class="navbar__link">Projets</a></li>
-        <li><a href="blog/index.html" class="navbar__link">Blog</a></li>
-        <li><a href="#contact" class="navbar__link">Contact</a></li>
-      </ul>
-      <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
-        <svg class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        <svg class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-      </button>
-      <button class="navbar__toggle" id="navbar-toggle" aria-label="Menu" aria-expanded="false">
-        <span class="navbar__toggle-bar" aria-hidden="true"></span>
-        <span class="navbar__toggle-bar" aria-hidden="true"></span>
-        <span class="navbar__toggle-bar" aria-hidden="true"></span>
-      </button>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="index.html"><span class="nav__mark" aria-hidden="true">EK</span><span>Eddy Kentsa</span></a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html#work" data-i18n="nav.work">Work</a>
+        <a href="lab.html" data-i18n="nav.lab">AI Product Lab</a>
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav__tools">
+        <button type="button" id="lang-toggle" class="icon-btn" data-i18n-attr="aria-label:nav.language"><span data-i18n="nav.langCode">FR</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" data-i18n-attr="aria-label:nav.theme">
+          <svg class="theme-icon--sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="theme-icon--moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button type="button" id="nav-burger" class="icon-btn nav__burger" aria-expanded="false" aria-controls="nav-panel" data-i18n-attr="aria-label:nav.menu">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
-  </nav>
-
-  <header id="hero" class="hero">
-    <div class="container hero-content">
-      <h1>Eddy KENTSA</h1>
-      <p class="hero-subtitle">Développeur en formation</p>
-      <p class="hero-tagline">Je construis des projets concrets avec l'IA.</p>
-      <a href="#projects" class="btn">Voir mes projets</a>
+    <div class="nav__panel" id="nav-panel">
+      <div class="container">
+        <a href="index.html#work" data-i18n="nav.work">Work</a>
+        <a href="lab.html" data-i18n="nav.lab">AI Product Lab</a>
+        <a href="index.html#about" data-i18n="nav.about">About</a>
+        <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <section id="about" class="about">
-      <div class="container">
-        <h2>À propos</h2>
-        <div class="about__grid">
-          <div class="about__photo" role="img" aria-label="Photo de profil de Eddy KENTSA">
-            <span aria-hidden="true">Photo</span>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">AI Product Builder</p>
+          <h1 class="display" data-i18n="hero.title">I make new technology land in complex organizations.</h1>
+          <p class="lead" data-i18n="hero.lead">And I build AI products myself, to understand from the inside what I deploy.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#work" data-i18n="hero.cta.work">See my work</a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta.contact">Get in touch</a>
           </div>
-          <div class="about__text">
-            <p>Passionné par la technologie et l'intelligence artificielle, j'apprends à construire des projets concrets en utilisant les outils les plus avancés du marché. Ce portfolio est lui-même construit avec Claude Code.</p>
-          </div>
+        </div>
+        <div class="hero__photo">
+          <img src="assets/images/eddy-kentsa.jpg" alt="Eddy Kentsa" width="640" height="640">
         </div>
       </div>
     </section>
 
-    <section id="projects" class="projects">
+    <div class="container">
+      <ul class="proof">
+        <li class="proof__item"><span class="proof__value" data-i18n="proof.users.value">7,500</span><span class="proof__label" data-i18n="proof.users">users onboarded</span><span class="proof__detail" data-i18n="proof.users.detail">platform rollout at Arval (BNP Paribas)</span></li>
+        <li class="proof__item"><span class="proof__value">30</span><span class="proof__label" data-i18n="proof.countries">countries</span><span class="proof__detail" data-i18n="proof.countries.detail">in the same rollout</span></li>
+        <li class="proof__item"><span class="proof__value">1</span><span class="proof__label" data-i18n="proof.shipped">app in use</span><span class="proof__detail" data-i18n="proof.shipped.detail">tested with real users</span></li>
+        <li class="proof__item"><span class="proof__value">12</span><span class="proof__label" data-i18n="proof.lab">AI products</span><span class="proof__detail" data-i18n="proof.lab.detail">on the lab roadmap</span></li>
+      </ul>
+    </div>
+
+    <section class="section" id="work">
       <div class="container">
-        <h2>Mes Projets</h2>
-        <div class="projects-grid" id="projects-grid"></div>
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="work.title">Selected work</p>
+          <h2 class="h2" data-i18n="work.lead">Built, deployed and improved with real users.</h2>
+        </div>
+        <div id="work-case"></div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section class="section" id="lab">
       <div class="container">
-        <h2>Me contacter</h2>
-        <p class="contact__intro">N'hésitez pas à me contacter pour toute collaboration ou opportunité.</p>
-        <form class="contact-form" action="#" method="POST">
-          <div class="contact-form__group">
-            <label for="name" class="contact-form__label">Nom</label>
-            <input type="text" id="name" name="name" class="contact-form__input" placeholder="Votre nom" required>
-          </div>
-          <div class="contact-form__group">
-            <label for="email" class="contact-form__label">Email</label>
-            <input type="email" id="email" name="email" class="contact-form__input" placeholder="votre@email.com" required>
-          </div>
-          <div class="contact-form__group">
-            <label for="message" class="contact-form__label">Message</label>
-            <textarea id="message" name="message" class="contact-form__input contact-form__textarea" placeholder="Votre message…" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn contact-form__submit">Envoyer</button>
-        </form>
-        <ul class="contact-links">
-          <li><a href="mailto:contact.ek.2018@gmail.com">contact.ek.2018@gmail.com</a></li>
-          <li><a href="https://github.com/eddy-kentsa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        </ul>
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="lab.title">AI Product Lab</p>
+          <h2 class="h2" data-i18n="lab.tagline">Build. Learn. Explore.</h2>
+          <p class="lead" data-i18n="lab.lead">An independent AI product lab.</p>
+        </div>
+        <div class="grid" id="lab-featured"></div>
+        <p class="lab-more"><a class="btn btn--ghost" href="lab.html"><span data-i18n="lab.seeAll">See all 12 products</span> →</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="about.title">About</p>
+        </div>
+        <div class="about">
+          <p data-i18n="about.p1">I lead IT transformation at Safran Aircraft Engines.</p>
+          <p data-i18n="about.p2">My background blends engineering, industry and digital transformation.</p>
+          <p data-i18n="about.p3">I am currently enrolled in INSEAD’s Global Executive MBA.</p>
+          <p class="about__looking" data-i18n="about.looking">I am looking for a role in an AI startup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact">
+        <p class="eyebrow" data-i18n="nav.contact">Contact</p>
+        <h2 class="h2" data-i18n="contact.title">Let’s talk</h2>
+        <p class="lead" data-i18n="contact.lead">A role, a mission, a product to deploy? Write to me.</p>
+        <div class="contact__links">
+          <a class="btn btn--primary" href="mailto:contact.ek.2018@gmail.com" data-i18n="contact.email">Send an e-mail</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/eddy-kentsa" target="_blank" rel="noopener" data-i18n="contact.linkedin">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/eddy-kentsa" target="_blank" rel="noopener" data-i18n="contact.github">All my code on GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container">
+    <div class="container footer__inner">
+      <p>© 2026 Eddy Kentsa · <span data-i18n="footer.built">Designed and built with Claude Code.</span></p>
       <ul class="footer__links">
-        <li><a href="https://github.com/eddy-kentsa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/eddy-kentsa" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/eddy-kentsa" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/eddy-kentsa" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="blog/index.html" data-i18n="footer.blog">Old blog (FR)</a></li>
       </ul>
-      <p class="footer__copy">&copy; 2026 Eddy KENTSA. Tous droits réservés.</p>
-      <p class="footer__credit">Construit avec Claude Code</p>
     </div>
   </footer>
 
-  <script src="js/main.js?v=2"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
 </body>
 </html>

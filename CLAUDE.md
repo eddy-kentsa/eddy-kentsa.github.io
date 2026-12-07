@@ -15,23 +15,27 @@ MonPortfolio — static personal portfolio website built with HTML, CSS, and van
 ## Design Guidelines
 
 - Minimalist, professional aesthetic
-- Dark background theme
+- Premium studio look: warm off-white (light) and dark themes, Instrument Serif headings + Inter body
 - Mobile-first responsive design (start with mobile styles, use `min-width` media queries for larger screens)
 
 ## Code Conventions
 
 - **Code language:** All variable names, function names, CSS classes, IDs, file names, and comments must be in English
-- **Visible content:** All user-facing text (headings, paragraphs, labels, alt text) must be in French
+- **Visible content:** bilingual English / French. Static texts live in `js/i18n.js` (`data-i18n` attributes); product texts live in `data/products.json` as `{ "en": …, "fr": … }`.
+- **Honesty rule:** never invent milestones, GitHub links, demo URLs or progress. Only mark a product released or live once it is verified.
 - Keep CSS in external stylesheets, JS in external scripts — no inline styles or scripts
 - Use semantic HTML elements (`<header>`, `<main>`, `<section>`, `<footer>`, etc.)
 
 ## File Structure
 
 ```
-index.html          — main entry point
-css/style.css       — global styles
-js/main.js          — main JavaScript
+index.html, lab.html, product.html — pages (shared header/footer copied in each)
+css/site.css        — styles of the new site
+js/i18n.js          — EN/FR texts, language handling
+js/site.js          — theme, menu, product rendering, filters
+data/products.json  — products (bilingual)
 assets/images/      — image assets
+blog/ + css/style.css + js/main.js — old French blog, kept until the engineering journal replaces it
 ```
 
 ## Development
