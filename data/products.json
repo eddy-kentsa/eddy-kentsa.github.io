@@ -1,7 +1,10 @@
 [
   {
     "id": "discipleship-tracker",
-    "name": { "en": "Discipleship Tracker", "fr": "Suivi du parcours" },
+    "name": {
+      "en": "Discipleship Tracker",
+      "fr": "Suivi du parcours"
+    },
     "section": "shipped",
     "status": "mvp-released",
     "tagline": {
@@ -16,9 +19,26 @@
       "en": "A mobile-first web app that lets members of a network of house churches track their progress through an 8-module teaching program, while leaders get a dashboard with alerts to know who needs support.",
       "fr": "Une application web pensée pour le téléphone : les membres d’un réseau d’églises de maison suivent leur progression dans un parcours de 8 modules, et les responsables disposent d’un tableau de bord avec des alertes pour savoir qui accompagner."
     },
-    "period": { "en": "Nov – Dec 2026", "fr": "nov. – déc. 2026" },
-    "skills": ["Google Apps Script", "Google Sheets", "HTML / CSS / JavaScript", "Role-based access", "Passwordless magic links", "clasp", "User testing"],
-    "milestones": { "spec": true, "prototype": true, "mvp": true, "deployed": true, "userTested": true },
+    "period": {
+      "en": "Nov – Dec 2026",
+      "fr": "nov. – déc. 2026"
+    },
+    "skills": [
+      "Google Apps Script",
+      "Google Sheets",
+      "HTML / CSS / JavaScript",
+      "Role-based access",
+      "Passwordless magic links",
+      "clasp",
+      "User testing"
+    ],
+    "milestones": {
+      "spec": true,
+      "prototype": true,
+      "mvp": true,
+      "deployed": true,
+      "userTested": true
+    },
     "github": null,
     "demo": null,
     "privateNote": {
@@ -27,51 +47,146 @@
     },
     "caseStudy": [
       {
-        "title": { "en": "The problem", "fr": "Le problème" },
+        "title": {
+          "en": "The problem",
+          "fr": "Le problème"
+        },
         "body": {
-          "en": ["A network of house churches runs an 8-module foundational teaching program. Leaders had no simple way to know who had followed which module, who was struggling, and who had drifted away.", "The challenge was not technical: it was adoption. People had to be willing to share where they stand — so the tool had to feel like support, not control."],
-          "fr": ["Un réseau d’églises de maison propose un parcours de 8 modules sur les fondamentaux. Les responsables n’avaient aucun moyen simple de savoir qui avait suivi quel module, qui avait des difficultés et qui avait décroché.", "Le défi n’était pas technique, mais d’adoption : il fallait que chacun accepte de dire où il en est. L’outil devait donc être vécu comme un accompagnement, pas comme un contrôle."]
+          "en": [
+            "A network of house churches runs an 8-module foundational teaching program. Leaders had no simple way to know who had followed which module, who was struggling, and who had drifted away.",
+            "The challenge was not technical: it was adoption. People had to be willing to share where they stand — so the tool had to feel like support, not control."
+          ],
+          "fr": [
+            "Un réseau d’églises de maison propose un parcours de 8 modules sur les fondamentaux. Les responsables n’avaient aucun moyen simple de savoir qui avait suivi quel module, qui avait des difficultés et qui avait décroché.",
+            "Le défi n’était pas technique, mais d’adoption : il fallait que chacun accepte de dire où il en est. L’outil devait donc être vécu comme un accompagnement, pas comme un contrôle."
+          ]
         }
       },
       {
-        "title": { "en": "What I built", "fr": "Ce que j’ai construit" },
+        "title": {
+          "en": "What I built",
+          "fr": "Ce que j’ai construit"
+        },
         "body": {
-          "en": ["Members sign up in one minute and get a personal link — no password. For each module they choose a level: “not yet”, “I want to review it”, “I can explain it”, “I live it out”, with optional self-check questions and a free comment.", "Leaders see only their own church; elders see the whole network. The dashboard shows progress per module and three kinds of alerts: someone wants to review a module, someone has been inactive for 4 weeks, or several members of the same church struggle with the same module.", "Everything is filtered server-side: the page never receives e-mails or access tokens."],
-          "fr": ["Les membres s’inscrivent en une minute et reçoivent un lien personnel, sans mot de passe. Pour chaque module, ils choisissent un niveau : « pas encore suivi », « je veux revoir », « je peux l’expliquer », « je le mets en pratique », avec des questions pour se situer et un commentaire libre.", "Un responsable ne voit que son église ; les anciens voient tout le réseau. Le tableau de bord montre la progression par module et trois types d’alertes : quelqu’un veut revoir un module, quelqu’un est inactif depuis 4 semaines, ou plusieurs membres d’une même église bloquent sur le même module.", "Tout est filtré côté serveur : la page ne reçoit jamais les e-mails ni les jetons d’accès."]
+          "en": [
+            "Members sign up in one minute and get a personal link — no password. For each module they choose a level: “not yet”, “I want to review it”, “I can explain it”, “I live it out”, with optional self-check questions and a free comment.",
+            "Leaders see only their own church; elders see the whole network. The dashboard shows progress per module and three kinds of alerts: someone wants to review a module, someone has been inactive for 4 weeks, or several members of the same church struggle with the same module.",
+            "Everything is filtered server-side: the page never receives e-mails or access tokens."
+          ],
+          "fr": [
+            "Les membres s’inscrivent en une minute et reçoivent un lien personnel, sans mot de passe. Pour chaque module, ils choisissent un niveau : « pas encore suivi », « je veux revoir », « je peux l’expliquer », « je le mets en pratique », avec des questions pour se situer et un commentaire libre.",
+            "Un responsable ne voit que son église ; les anciens voient tout le réseau. Le tableau de bord montre la progression par module et trois types d’alertes : quelqu’un veut revoir un module, quelqu’un est inactif depuis 4 semaines, ou plusieurs membres d’une même église bloquent sur le même module.",
+            "Tout est filtré côté serveur : la page ne reçoit jamais les e-mails ni les jetons d’accès."
+          ]
         }
       },
       {
-        "title": { "en": "Iterating with real users", "fr": "Itérer avec de vrais utilisateurs" },
+        "title": {
+          "en": "Iterating with real users",
+          "fr": "Itérer avec de vrais utilisateurs"
+        },
         "body": {
-          "en": ["After a demo, an elder pointed out that an app cannot prove “mastery”. I replaced the single “I master it” option with two levels that separate understanding from practice.", "Members then tested the app on their phones. Their feedback drove five changes in one day: a free comment per module, the Gospel module moved first because it is the first struggle of new believers, more visible self-check questions, a clearer consent explanation, and an onboarding that opens your page instantly — with a typo suggestion for e-mail addresses.", "Nobody objected to the app once they saw exactly what leaders see."],
-          "fr": ["Après une démonstration, un ancien a fait remarquer qu’une appli ne peut pas prouver la « maîtrise ». J’ai remplacé « Je maîtrise » par deux niveaux qui distinguent comprendre et vivre.", "Des membres ont ensuite testé l’appli sur leur téléphone. Leurs retours ont donné cinq changements en une journée : un commentaire libre par module, le module sur l’Évangile placé en premier car c’est le premier combat des nouveaux dans la foi, des questions pour se situer plus visibles, un consentement mieux expliqué, et une inscription qui ouvre la fiche tout de suite, avec une suggestion en cas de faute de frappe dans l’e-mail.", "Personne ne s’y est opposé, une fois qu’on leur a montré exactement ce que voient les responsables."]
+          "en": [
+            "After a demo, an elder pointed out that an app cannot prove “mastery”. I replaced the single “I master it” option with two levels that separate understanding from practice.",
+            "Members then tested the app on their phones. Their feedback drove five changes in one day: a free comment per module, the Gospel module moved first because it is the first struggle of new believers, more visible self-check questions, a clearer consent explanation, and an onboarding that opens your page instantly — with a typo suggestion for e-mail addresses.",
+            "Nobody objected to the app once they saw exactly what leaders see."
+          ],
+          "fr": [
+            "Après une démonstration, un ancien a fait remarquer qu’une appli ne peut pas prouver la « maîtrise ». J’ai remplacé « Je maîtrise » par deux niveaux qui distinguent comprendre et vivre.",
+            "Des membres ont ensuite testé l’appli sur leur téléphone. Leurs retours ont donné cinq changements en une journée : un commentaire libre par module, le module sur l’Évangile placé en premier car c’est le premier combat des nouveaux dans la foi, des questions pour se situer plus visibles, un consentement mieux expliqué, et une inscription qui ouvre la fiche tout de suite, avec une suggestion en cas de faute de frappe dans l’e-mail.",
+            "Personne ne s’y est opposé, une fois qu’on leur a montré exactement ce que voient les responsables."
+          ]
         }
       },
       {
-        "title": { "en": "What I learned", "fr": "Ce que j’en retiens" },
+        "title": {
+          "en": "What I learned",
+          "fr": "Ce que j’en retiens"
+        },
         "body": {
-          "en": ["Adoption is a design problem. Showing users the leaders’ view did more for trust than any privacy notice.", "Trust over surveillance: ask for consent once, then get out of the way. No reminders, no warnings on every screen.", "Ship in small, tested steps. Each of the 14 iterations was validated by explicit tests on a real phone before moving on."],
-          "fr": ["L’adoption est un problème de conception. Montrer aux utilisateurs la vue des responsables a fait plus pour la confiance que n’importe quel avertissement.", "La confiance plutôt que la surveillance : demander l’accord une fois, puis s’effacer. Pas de rappels ni d’avertissements à chaque écran.", "Livrer par petites étapes testées. Chacune des 14 itérations a été validée par des tests explicites sur un vrai téléphone avant de passer à la suivante."]
+          "en": [
+            "Adoption is a design problem. Showing users the leaders’ view did more for trust than any privacy notice.",
+            "Trust over surveillance: ask for consent once, then get out of the way. No reminders, no warnings on every screen.",
+            "Ship in small, tested steps. Each of the 14 iterations was validated by explicit tests on a real phone before moving on."
+          ],
+          "fr": [
+            "L’adoption est un problème de conception. Montrer aux utilisateurs la vue des responsables a fait plus pour la confiance que n’importe quel avertissement.",
+            "La confiance plutôt que la surveillance : demander l’accord une fois, puis s’effacer. Pas de rappels ni d’avertissements à chaque écran.",
+            "Livrer par petites étapes testées. Chacune des 14 itérations a été validée par des tests explicites sur un vrai téléphone avant de passer à la suivante."
+          ]
         }
       }
     ]
+  },
+  {
+    "id": "factorymind-ai",
+    "name": "FactoryMind AI",
+    "section": "season1",
+    "status": "planned",
+    "tagline": {
+      "en": "Make operations intelligent.",
+      "fr": "Rendre les opérations intelligentes."
+    },
+    "category": {
+      "en": "Industrial AI",
+      "fr": "IA industrielle"
+    },
+    "description": {
+      "en": "An AI-powered industrial operations assistant that analyzes production data, identifies bottlenecks and recommends performance improvements.",
+      "fr": "Un assistant pour les opérations industrielles : il analyse les données de production, repère les goulets d’étranglement et recommande des pistes d’amélioration."
+    },
+    "skills": [
+      "Data science",
+      "Predictive analytics",
+      "Optimization",
+      "Industrial intelligence"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
+    "github": null,
+    "demo": null,
+    "priority": "P1",
+    "featured": true
   },
   {
     "id": "strategy-simulator",
     "name": "Strategy Simulator",
     "section": "season1",
     "featured": true,
-    "priority": "P1",
+    "priority": "P2",
     "status": "planned",
-    "tagline": { "en": "Think. Decide. Lead.", "fr": "Réfléchir. Décider. Diriger." },
-    "category": { "en": "Gaming & Business Strategy", "fr": "Jeu & stratégie d’entreprise" },
+    "tagline": {
+      "en": "Think. Decide. Lead.",
+      "fr": "Réfléchir. Décider. Diriger."
+    },
+    "category": {
+      "en": "Gaming & Business Strategy",
+      "fr": "Jeu & stratégie d’entreprise"
+    },
     "description": {
       "en": "An immersive business simulation game where players become CEOs, make strategic decisions, manage financial performance, lead teams and navigate economic uncertainty.",
       "fr": "Un jeu de simulation d’entreprise immersif : le joueur devient PDG, prend des décisions stratégiques, pilote la performance financière, dirige des équipes et traverse l’incertitude économique."
     },
-    "skills": ["Game engineering", "Financial modeling", "AI agents", "Simulation", "State management"],
+    "skills": [
+      "Game engineering",
+      "Financial modeling",
+      "AI agents",
+      "Simulation",
+      "State management"
+    ],
     "mvpEstimate": "12–20 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   },
@@ -79,18 +194,35 @@
     "id": "homevision-ai",
     "name": "HomeVision AI",
     "section": "season1",
-    "featured": true,
-    "priority": "P2",
+    "featured": false,
+    "priority": "P3",
     "status": "planned",
-    "tagline": { "en": "Imagine. Renovate. Transform.", "fr": "Imaginer. Rénover. Transformer." },
-    "category": { "en": "Interior Design & Home Improvement", "fr": "Décoration & rénovation" },
+    "tagline": {
+      "en": "Imagine. Renovate. Transform.",
+      "fr": "Imaginer. Rénover. Transformer."
+    },
+    "category": {
+      "en": "Interior Design & Home Improvement",
+      "fr": "Décoration & rénovation"
+    },
     "description": {
       "en": "An AI-powered home renovation assistant that transforms room photos into interior design concepts, helps plan renovations, manage budgets and collaborate with family members.",
       "fr": "Un assistant de rénovation propulsé par l’IA : il transforme les photos d’une pièce en idées d’aménagement, aide à planifier les travaux, à tenir le budget et à décider en famille."
     },
-    "skills": ["Multimodal AI", "Image generation", "Computer vision", "UX design"],
+    "skills": [
+      "Multimodal AI",
+      "Image generation",
+      "Computer vision",
+      "UX design"
+    ],
     "mvpEstimate": "10–18 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   },
@@ -98,103 +230,179 @@
     "id": "ai-boardroom",
     "name": "AI Boardroom",
     "section": "season1",
-    "priority": "P3",
+    "priority": "P4",
     "status": "planned",
-    "tagline": { "en": "Challenge your thinking.", "fr": "Mettez vos idées à l’épreuve." },
-    "category": { "en": "Strategic Intelligence", "fr": "Intelligence stratégique" },
+    "tagline": {
+      "en": "Challenge your thinking.",
+      "fr": "Mettez vos idées à l’épreuve."
+    },
+    "category": {
+      "en": "Strategic Intelligence",
+      "fr": "Intelligence stratégique"
+    },
     "description": {
       "en": "A virtual executive committee composed of specialized AI agents that challenge assumptions, debate strategic decisions and produce executive recommendations.",
       "fr": "Un comité de direction virtuel composé d’agents IA spécialisés : ils remettent en cause les hypothèses, débattent des décisions stratégiques et produisent des recommandations pour la direction."
     },
-    "skills": ["Multi-agent systems", "Orchestration", "Reasoning", "Memory", "AI evaluation"],
+    "skills": [
+      "Multi-agent systems",
+      "Orchestration",
+      "Reasoning",
+      "Memory",
+      "AI evaluation"
+    ],
     "mvpEstimate": "8–15 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
-    "demo": null
+    "demo": null,
+    "featured": false
   },
   {
     "id": "deallens-ai",
     "name": "DealLens AI",
     "section": "season1",
-    "priority": "P4",
+    "priority": "P5",
     "status": "planned",
-    "tagline": { "en": "See beyond the numbers.", "fr": "Voir au-delà des chiffres." },
-    "category": { "en": "Finance & M&A", "fr": "Finance & fusions-acquisitions" },
+    "tagline": {
+      "en": "See beyond the numbers.",
+      "fr": "Voir au-delà des chiffres."
+    },
+    "category": {
+      "en": "Finance & M&A",
+      "fr": "Finance & fusions-acquisitions"
+    },
     "description": {
       "en": "An AI-powered financial analyst that evaluates companies, analyzes financial statements, explores acquisition opportunities and generates investment memos.",
       "fr": "Un analyste financier propulsé par l’IA : il évalue des entreprises, analyse les états financiers, explore des opportunités d’acquisition et rédige des notes d’investissement."
     },
-    "skills": ["RAG", "Financial modeling", "PDF processing", "Structured outputs"],
+    "skills": [
+      "RAG",
+      "Financial modeling",
+      "PDF processing",
+      "Structured outputs"
+    ],
     "mvpEstimate": "12–20 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
-    "demo": null
+    "demo": null,
+    "featured": false
   },
   {
     "id": "ai-chief-of-staff",
     "name": "AI Chief of Staff",
     "section": "season1",
-    "priority": "P5",
+    "priority": "P6",
     "status": "planned",
-    "tagline": { "en": "Focus on what matters.", "fr": "Se concentrer sur l’essentiel." },
-    "category": { "en": "Executive Productivity", "fr": "Productivité des dirigeants" },
+    "tagline": {
+      "en": "Focus on what matters.",
+      "fr": "Se concentrer sur l’essentiel."
+    },
+    "category": {
+      "en": "Executive Productivity",
+      "fr": "Productivité des dirigeants"
+    },
     "description": {
       "en": "A personal executive assistant that consolidates priorities, emails, meetings, decisions and strategic objectives into actionable daily briefings.",
       "fr": "Un assistant de direction personnel : il rassemble priorités, e-mails, réunions, décisions et objectifs stratégiques dans un point quotidien directement actionnable."
     },
-    "skills": ["API integration", "OAuth", "Tool calling", "Automation", "Agentic workflows"],
+    "skills": [
+      "API integration",
+      "OAuth",
+      "Tool calling",
+      "Automation",
+      "Agentic workflows"
+    ],
     "mvpEstimate": "15–25 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
-    "demo": null
+    "demo": null,
+    "featured": false
   },
   {
     "id": "negotiation-arena",
     "name": "Negotiation Arena",
     "section": "season1",
-    "priority": "P6",
+    "priority": "P7",
     "status": "planned",
-    "tagline": { "en": "Master difficult conversations.", "fr": "Maîtriser les conversations difficiles." },
-    "category": { "en": "Voice AI & Leadership", "fr": "IA vocale & leadership" },
+    "tagline": {
+      "en": "Master difficult conversations.",
+      "fr": "Maîtriser les conversations difficiles."
+    },
+    "category": {
+      "en": "Voice AI & Leadership",
+      "fr": "IA vocale & leadership"
+    },
     "description": {
       "en": "An interactive AI-powered negotiation simulator for practicing sales conversations, fundraising, executive interviews and complex business negotiations.",
       "fr": "Un simulateur de négociation interactif propulsé par l’IA, pour s’entraîner aux rendez-vous commerciaux, aux levées de fonds, aux entretiens de direction et aux négociations complexes."
     },
-    "skills": ["Voice AI", "Speech-to-text", "Text-to-speech", "Conversational agents", "Streaming"],
+    "skills": [
+      "Voice AI",
+      "Speech-to-text",
+      "Text-to-speech",
+      "Conversational agents",
+      "Streaming"
+    ],
     "mvpEstimate": "12–22 h",
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
-    "demo": null
+    "demo": null,
+    "featured": false
   },
   {
     "id": "mba-tutor",
     "name": "MBA Tutor",
     "section": "season2",
     "status": "backlog",
-    "tagline": { "en": "Learn smarter. Think deeper.", "fr": "Apprendre mieux. Réfléchir plus loin." },
-    "category": { "en": "Education & Adaptive Learning", "fr": "Éducation & apprentissage adaptatif" },
+    "tagline": {
+      "en": "Learn smarter. Think deeper.",
+      "fr": "Apprendre mieux. Réfléchir plus loin."
+    },
+    "category": {
+      "en": "Education & Adaptive Learning",
+      "fr": "Éducation & apprentissage adaptatif"
+    },
     "description": {
       "en": "A personalized AI tutor that transforms MBA course materials into interactive lessons, quizzes, case studies and personalized learning plans.",
       "fr": "Un tuteur IA personnalisé : il transforme les supports de cours d’un MBA en leçons interactives, quiz, études de cas et plans d’apprentissage sur mesure."
     },
-    "skills": ["RAG", "Knowledge retrieval", "Adaptive learning", "AI evaluation"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
-    "github": null,
-    "demo": null
-  },
-  {
-    "id": "factorymind-ai",
-    "name": "FactoryMind AI",
-    "section": "season2",
-    "status": "backlog",
-    "tagline": { "en": "Make operations intelligent.", "fr": "Rendre les opérations intelligentes." },
-    "category": { "en": "Industrial AI", "fr": "IA industrielle" },
-    "description": {
-      "en": "An AI-powered industrial operations assistant that analyzes production data, identifies bottlenecks and recommends performance improvements.",
-      "fr": "Un assistant pour les opérations industrielles : il analyse les données de production, repère les goulets d’étranglement et recommande des pistes d’amélioration."
+    "skills": [
+      "RAG",
+      "Knowledge retrieval",
+      "Adaptive learning",
+      "AI evaluation"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
     },
-    "skills": ["Data science", "Predictive analytics", "Optimization", "Industrial intelligence"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
     "github": null,
     "demo": null
   },
@@ -203,14 +411,31 @@
     "name": "Venture Radar",
     "section": "season2",
     "status": "backlog",
-    "tagline": { "en": "Discover what comes next.", "fr": "Découvrir ce qui vient." },
-    "category": { "en": "Entrepreneurship & Market Intelligence", "fr": "Entrepreneuriat & veille de marché" },
+    "tagline": {
+      "en": "Discover what comes next.",
+      "fr": "Découvrir ce qui vient."
+    },
+    "category": {
+      "en": "Entrepreneurship & Market Intelligence",
+      "fr": "Entrepreneuriat & veille de marché"
+    },
     "description": {
       "en": "An intelligent research agent that discovers emerging markets, underserved customer needs and potential startup opportunities.",
       "fr": "Un agent de recherche qui repère les marchés émergents, les besoins clients mal servis et les opportunités de création de startup."
     },
-    "skills": ["Research agents", "Web search", "Data aggregation", "Opportunity scoring"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "skills": [
+      "Research agents",
+      "Web search",
+      "Data aggregation",
+      "Opportunity scoring"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   },
@@ -219,14 +444,31 @@
     "name": "Decision Journal AI",
     "section": "season2",
     "status": "backlog",
-    "tagline": { "en": "Become a better decision-maker.", "fr": "Mieux décider, avec le temps." },
-    "category": { "en": "Decision Science", "fr": "Science de la décision" },
+    "tagline": {
+      "en": "Become a better decision-maker.",
+      "fr": "Mieux décider, avec le temps."
+    },
+    "category": {
+      "en": "Decision Science",
+      "fr": "Science de la décision"
+    },
     "description": {
       "en": "An intelligent decision journal that records assumptions, predictions and outcomes to help users improve their judgment over time.",
       "fr": "Un journal de décisions intelligent : il garde la trace des hypothèses, des prévisions et des résultats pour aider à affiner son jugement au fil du temps."
     },
-    "skills": ["Long-term memory", "Semantic search", "Statistics", "Personalization"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "skills": [
+      "Long-term memory",
+      "Semantic search",
+      "Statistics",
+      "Personalization"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   },
@@ -235,14 +477,31 @@
     "name": "Polyglot AI",
     "section": "season2",
     "status": "backlog",
-    "tagline": { "en": "Speak with confidence.", "fr": "Parler avec assurance." },
-    "category": { "en": "Language Learning & Voice AI", "fr": "Langues & IA vocale" },
+    "tagline": {
+      "en": "Speak with confidence.",
+      "fr": "Parler avec assurance."
+    },
+    "category": {
+      "en": "Language Learning & Voice AI",
+      "fr": "Langues & IA vocale"
+    },
     "description": {
       "en": "A personalized voice-based language coach that adapts conversations to the user’s professional and personal life.",
       "fr": "Un coach de langues personnel, à la voix, qui adapte les conversations à la vie professionnelle et personnelle de chacun."
     },
-    "skills": ["Voice AI", "Adaptive learning", "Spaced repetition", "Conversational memory"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "skills": [
+      "Voice AI",
+      "Adaptive learning",
+      "Spaced repetition",
+      "Conversational memory"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   },
@@ -251,14 +510,31 @@
     "name": "Legacy AI",
     "section": "season2",
     "status": "backlog",
-    "tagline": { "en": "Preserve what matters.", "fr": "Préserver l’essentiel." },
-    "category": { "en": "Digital Memory & Storytelling", "fr": "Mémoire numérique & récit" },
+    "tagline": {
+      "en": "Preserve what matters.",
+      "fr": "Préserver l’essentiel."
+    },
+    "category": {
+      "en": "Digital Memory & Storytelling",
+      "fr": "Mémoire numérique & récit"
+    },
     "description": {
       "en": "A private AI-powered family archive that transforms audio recordings, photographs and personal stories into an interactive family history.",
       "fr": "Une archive familiale privée propulsée par l’IA : elle transforme enregistrements audio, photos et récits personnels en une histoire de famille interactive."
     },
-    "skills": ["Multimodal RAG", "Transcription", "Storytelling", "Secure data storage"],
-    "milestones": { "spec": false, "prototype": false, "mvp": false, "deployed": false, "userTested": false },
+    "skills": [
+      "Multimodal RAG",
+      "Transcription",
+      "Storytelling",
+      "Secure data storage"
+    ],
+    "milestones": {
+      "spec": false,
+      "prototype": false,
+      "mvp": false,
+      "deployed": false,
+      "userTested": false
+    },
     "github": null,
     "demo": null
   }
